@@ -1,0 +1,3 @@
+condition,added_capacitance_pF_approx,input_clocks,high_to_low_ps,low_to_high_ps,mean_ps
+baseline,0,original,18,9,13.5
+loaded,1,slower,2017,1956,1986.5
